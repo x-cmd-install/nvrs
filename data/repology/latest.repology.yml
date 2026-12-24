@@ -67,3 +67,28 @@
     - packages@koi.rip
   licenses:
     - MIT
+- repo: vaur
+  srcname: nvrs
+  binname: nvrs
+  visiblename: nvrs
+  version: 0.1.10
+  origversion: 0.1.10-1
+  status: newest
+  summary: Fast new version checker for software releases
+  maintainers:
+    - orhun@aur
+    - koibtw@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: nvrs-bin
+  binname: nvrs-bin
+  visiblename: nvrs-bin
+  version: 0.1.9
+  origversion: 0.1.9-1
+  status: outdated
+  summary: Fast new version checker for software releases
+  maintainers:
+    - tee@aur
+  licenses:
+    - MIT
